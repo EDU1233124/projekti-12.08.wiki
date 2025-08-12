@@ -18,4 +18,4 @@ Peruskäyttöjäjestelmänä on  **Windows 11 Enterprize** Kotikäännös `xxxxx
 *visual studio guide
 *Github dekstop
 
-Lisäksi opettajan työasemaan asennetaan Windows-palvelimenetäpääkäyttäjätyökalut
+Lisäksi opettajan työasemaan asennetaan Windows-palvelimenen etäpääkäyttäjätyökalut
