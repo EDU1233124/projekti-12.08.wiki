@@ -5,10 +5,10 @@ Luokan a253 työasemat ovat * lenovo XXX- sarjan  tietokoneita.
 
 | Komponentti | Arvo | 
 |---|---|
-Prosessori | ?
-Keskusmuisti |?
-1. Levy | ?
-Näytönohjain |?
+Prosessori | AMD ryzen 7 pro
+Keskusmuisti |32
+1. Levy | 2t
+Näytönohjain | radeon 780M graphics
 Verkkokortti |?
 Äänikortti   |?
 
@@ -19,6 +19,6 @@ numeroidaan juoksevasti eturivistä alkaen vasemmalta oikealle.
 
 |Koneen nimi |MAC-osoite | IP-osoite |
 |---|---|---|
-WSEK3A253-00 | ? | ?
+WSEK3A253-08 | ? | ?
 
 
