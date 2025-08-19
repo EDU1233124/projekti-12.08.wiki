@@ -16,4 +16,7 @@ halutaan, että kaikki toimialueen käyttäjät saavat luoda ja konfiguroida vir
 
 avaa `Control Panel` ja sieltä `user account`
 
+<img width="1125" height="634" alt="explorer_wTxL2QfiBl" src="https://github.com/user-attachments/assets/e1bf4d38-ef68-4874-bf9d-da9f7f4a7bee" />
+
+Paina `Manage User Accounts`
 
