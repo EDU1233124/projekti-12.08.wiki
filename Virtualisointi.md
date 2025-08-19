@@ -20,3 +20,4 @@ avaa `Control Panel` ja sieltä `user account`
 
 Paina `Manage User Accounts`
 
+
