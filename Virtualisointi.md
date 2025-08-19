@@ -12,4 +12,8 @@ ohjaus paneelin avulla
 ### hyper-V hallinta oikeudet
 Jotta tietokoneen käyttäjät pääsevät luomaan uusia Hyper-V järjestelmiä. heille on annettava oikeudet käyttää Hyper-V
 Manager -sovellusta. Se tehdään lisäämällä käyttäjä paikalliseen `Hyper-V Adminstrator`- käyttäjäryhmään. Jos
-halutaan, että kaikki toimialueen käyttäjät saavat luoda ja konfiguroida virtuaalikoneita, lisätään toimialueen `domain users`-Ryhmö paikallisen `Hyper-V Adminstrators`_ryhmän jäseneksi.
+halutaan, että kaikki toimialueen käyttäjät saavat luoda ja konfiguroida virtuaalikoneita, lisätään toimialueen `domain users`-Ryhmö paikallisen `Hyper-V Adminstrators`_ryhmän jäseneksi.Asetus tehdään seuraavasti:
+
+avaa `Control Panel` ja sieltä `user account`
+
+
