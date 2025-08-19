@@ -24,4 +24,5 @@ Paina `Manage User Accounts` ja siirrt `Advanced` -välilehdelle ja paina `Advan
 <img width="946" height="722" alt="mmc_iXZF4Owh50" src="https://github.com/user-attachments/assets/06d05d83-a2d8-42b4-8b03-1f24bf01c1f4" />
 
 
-
+Ryhmän avaamisen jälkeen painetaan `Add...`-painiketta ja lisätään toimialueesta (location starasoft.intra) `Domain
+Users`-Ryhmä. Lisäksi lisätään paikallisen asennuksessa käytetty tunnus ryhmään.
