@@ -7,3 +7,9 @@ Hyper-V otettiin käyttöön lisäämällä siihen liittyvät Windows ominaisuud
 ohjaus paneelin avulla
 
 <img width="1125" height="634" alt="Aa5RmHJYOv" src="https://github.com/user-attachments/assets/9355611d-3403-4e3d-b3f0-8d9e630f02c2" />
+
+
+### hyper-V hallinta oikeudet
+Jotta tietokoneen käyttäjät pääsevät luomaan uusia Hyper-V järjestelmiä. heille on annettava oikeudet käyttää Hyper-V
+Manager -sovellusta. Se tehdään lisäämällä käyttäjä paikalliseen `Hyper-V Adminstrator`- käyttäjäryhmään. Jos
+halutaan, että kaikki toimialueen käyttäjät saavat luoda ja konfiguroida virtuaalikoneita, lisätään toimialueen `domain users`-Ryhmö paikallisen `Hyper-V Adminstrators`_ryhmän jäseneksi.
